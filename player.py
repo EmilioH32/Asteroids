@@ -3,7 +3,7 @@ from circleshape import *
 from shot import Shot
 
 class Player(CircleShape):
-    def __init__(self, x, y, PLAYER_RADIUS):
+    def __init__(self, x, y, PLAYER_RADIUS = PLAYER_RADIUS):
         super().__init__(x, y, PLAYER_RADIUS)
         self.rotation = 0
         self.shotCD = 0
